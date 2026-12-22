@@ -1,12 +1,17 @@
-const root = document.documentElement;
-const saved = (() => { try { return localStorage.getItem("theme"); } catch { return null; } })();
-const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-root.dataset.theme = saved || (prefersDark ? "dark" : "light");
-
-document.getElementById("theme-toggle").addEventListener("click", () => {
-  const next = root.dataset.theme === "dark" ? "light" : "dark";
-  root.dataset.theme = next;
-  try { localStorage.setItem("theme", next); } catch {}
+document.querySelectorAll(".actions").forEach(function (bar) {
+  var panels = bar.parentElement.querySelectorAll(".panel");
+  var buttons = bar.querySelectorAll("button.pill");
+  buttons.forEach(function (btn, i) {
+    btn.addEventListener("click", function () {
+      var open = btn.getAttribute("aria-expanded") === "true";
+      buttons.forEach(function (b, j) {
+        b.setAttribute("aria-expanded", "false");
+        panels[j].hidden = true;
+      });
+      if (!open) {
+        btn.setAttribute("aria-expanded", "true");
+        panels[i].hidden = false;
+      }
+    });
+  });
 });
-
-document.getElementById("year").textContent = new Date().getFullYear();
