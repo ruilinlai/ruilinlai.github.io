@@ -26,9 +26,9 @@ button.pill[aria-expanded="true"]::before { content:"\2212"; }
 a.co { text-decoration:none; border-bottom:1px dotted #1a4fa0; }
 a.co:hover { border-bottom-style:solid; }
 .t { font-weight:700; }
-.t.auth { color:#7a5c00; }
+.t.auth { color:#a23b2a; }
 .t.jud { color:#0b4f6c; }
-.t.comm { color:#a23b2a; }
+.t.comm { color:#7a5c00; }
 html { scrollbar-gutter:stable; overflow-y:scroll; }
 
 /* keyboard focus */
