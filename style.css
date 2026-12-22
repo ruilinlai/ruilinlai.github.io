@@ -17,10 +17,12 @@ footer { max-width:720px; margin:0 auto; padding:1rem 1.25rem 2rem; color:#888; 
 .papers li { display:grid; grid-template-columns:2.4rem 1fr; margin-bottom:1.1rem; }
 .n { color:#222; font-weight:700; }
 .award { display:block; margin-top:.2rem; font-size:.9rem; color:#666; }
-details.abs { margin-top:.4rem; }
-details.abs summary { display:inline-flex; align-items:center; gap:.35rem; cursor:pointer; list-style:none; font-family:system-ui, sans-serif; font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; color:#555; border:1px solid #ccc; border-radius:999px; padding:.1rem .7rem; }
+.actions { position:relative; margin-top:.4rem; }
+details.abs summary { width:6rem; box-sizing:border-box; justify-content:center; display:inline-flex; align-items:center; gap:.35rem; cursor:pointer; list-style:none; font-family:system-ui, sans-serif; font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; color:#555; border:1px solid #ccc; border-radius:999px; padding:.1rem .7rem; }
 details.abs summary::-webkit-details-marker { display:none; }
 details.abs summary::before { content:"+"; font-weight:700; }
 details.abs[open] summary::before { content:"\2212"; }
 details.abs summary:hover { background:#f3f3f3; color:#222; }
 details.abs p { margin:.6rem 0 0; padding:.7rem .9rem; background:#eef2f9; border-radius:6px; font-size:.95rem; line-height:1.55; color:#333; }
+.pill { position:absolute; top:0; left:6.5rem; display:inline-flex; align-items:center; font-family:system-ui, sans-serif; font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; color:#555; border:1px solid #ccc; border-radius:999px; padding:.1rem .7rem; text-decoration:none; }
+.pill:hover { background:#f3f3f3; color:#222; }
