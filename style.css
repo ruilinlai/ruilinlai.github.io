@@ -30,3 +30,26 @@ a.co:hover { border-bottom-style:solid; }
 .t.jud { color:#0b4f6c; }
 .t.comm { color:#a23b2a; }
 html { scrollbar-gutter:stable; overflow-y:scroll; }
+
+/* keyboard focus */
+a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid #1a4fa0; outline-offset:2px; border-radius:4px; }
+.pill:focus-visible { border-radius:999px; }
+.pill:active { background:#e6e6e6; }
+.pill[aria-expanded="true"] { background:#eef2f9; border-color:#9bb0d3; color:#222; }
+a:hover { text-decoration:underline; }
+.btn:focus-visible { outline-color:#1a4fa0; outline-offset:3px; }
+
+/* print */
+@media print {
+  body { font-size:11pt; line-height:1.45; color:#000; background:#fff; }
+  header, [data-research-map], .actions, .rm-wrap, footer { display:none !important; }
+  main { max-width:none; padding:0; }
+  h1 { margin-top:0; }
+  .panel[hidden] { display:block !important; }
+  .panel p { background:none; border-left:2px solid #999; border-radius:0; padding:0 0 0 .6rem; font-size:10pt; margin:.3rem 0 0; }
+  .papers li { break-inside:avoid; }
+  h2, h3 { break-after:avoid; }
+  a, a.co { color:#000; text-decoration:none; border:0; }
+  .btn { border:1px solid #000; background:none; color:#000; }
+}
+.pill:hover { text-decoration:none; }
