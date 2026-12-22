@@ -18,7 +18,7 @@ footer { max-width:720px; margin:0 auto; padding:1rem 1.25rem 2rem; color:#888; 
 .n { color:#222; font-weight:700; }
 .award { display:block; margin-top:.2rem; font-size:.9rem; color:#666; }
 .actions { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.4rem; }
-.pill { box-sizing:border-box; height:1.6rem; line-height:1; display:inline-flex; align-items:center; justify-content:center; gap:.35rem; font-family:system-ui, sans-serif; font-size:.78rem; letter-spacing:.04em; text-transform:uppercase; color:#555; background:none; border:1px solid #ccc; border-radius:999px; padding:0 .8rem; text-decoration:none; cursor:pointer; }
+.pill { box-sizing:border-box; height:1.8rem; line-height:1; display:inline-flex; align-items:center; justify-content:center; gap:.35rem; font-family:system-ui, sans-serif; font-size:.88rem; letter-spacing:.04em; text-transform:uppercase; color:#555; background:none; border:1px solid #ccc; border-radius:999px; padding:0 .8rem; text-decoration:none; cursor:pointer; }
 button.pill::before { content:"+"; font-weight:700; }
 button.pill[aria-expanded="true"]::before { content:"\2212"; }
 .pill:hover { background:#f3f3f3; color:#222; }
