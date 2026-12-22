@@ -13,3 +13,6 @@ a { color:#1a4fa0; }
 .award { display:block; font-size:.9rem; color:#666; }
 .btn { display:inline-block; padding:.5rem 1.1rem; background:#222; color:#fff; text-decoration:none; border-radius:4px; font-family:system-ui, sans-serif; }
 footer { max-width:720px; margin:0 auto; padding:1rem 1.25rem 2rem; color:#888; font-size:.85rem; border-top:1px solid #eee; }
+.papers { list-style:none; padding:0; }
+.n { display:inline-block; min-width:2rem; color:#777; }
+.abs { color:#777; font-size:.9rem; }
